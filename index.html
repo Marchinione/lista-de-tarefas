@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Lista de Tarefas</h1>
+    <form id="formulario">
+      <label for="nova-tarefa">Nova tarefa</label>
+      <div class="linha">
+        <input id="nova-tarefa" name="tarefa" type="text" placeholder="Ex.: estudar JavaScript" required>
+        <button type="submit">Adicionar</button>
+      </div>
+    </form>
+    <ul id="lista"></ul>
+    <p id="vazio">Nenhuma tarefa ainda. Adicione a primeira!</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
